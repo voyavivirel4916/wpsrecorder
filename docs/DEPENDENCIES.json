@@ -1,0 +1,11 @@
+{
+  "ffmpeg": {
+    "package": "ffmpeg-n8.1-latest-win64-lgpl-shared-8.1.zip",
+    "source": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases",
+    "sha256": "372749c091e1ae21c1a39f8367100d1b29782c925414870867a890ca12813e9d",
+    "encoder": "libopenh264",
+    "note": "Identity is pinned by archive hash; latest release URLs are not reproducible version pins. Preserve this exact archive locally."
+  },
+  "qt": {"version": "5.15.11", "source": "course-provided vcpkg x64-windows package", "components_used": ["Core", "Network", "Gui", "Widgets", "Test", "Multimedia", "MultimediaWidgets"]},
+  "toolchain": {"language": "C++17", "compiler": "MSVC 19.44.35219.0", "cmake": "3.28.1", "sdk": "10.0.26100.0"}
+}

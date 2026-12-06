@@ -1,0 +1,32 @@
+[
+  {
+    "name": "whisper-v1.7.6-x64.zip",
+    "url": "https://github.com/ggml-org/whisper.cpp/releases/download/v1.7.6/whisper-bin-x64.zip",
+    "size": 3675974,
+    "sha256": "0d2eca299c248f965bd0341bcb219db4b433c7f0c0ce2200d4df85765e8156a9"
+  },
+  {
+    "name": "sherpa-onnx-v2.0.3-win-x64.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/v2.0.3/sherpa-onnx-v2.0.3-win-x64-shared-MD-Release.tar.bz2",
+    "size": 27162680,
+    "sha256": "dd1eea0b1f88733aefebd8397412b7f17d00fa1d44140f4c69d11f060c0156d5"
+  },
+  {
+    "name": "vits-zh-aishell3.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-zh-aishell3.tar.bz2",
+    "size": 146922607,
+    "sha256": "c476bd76d7a25171014bdc1e3a38422f5af2045f43852d90dc4df67660482e20"
+  },
+  {
+    "name": "ggml-base.bin",
+    "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
+    "size": 147951465,
+    "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe"
+  },
+  {
+    "name": "vits-melo-tts-zh_en.tar.bz2",
+    "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-melo-tts-zh_en.tar.bz2",
+    "size": 167006755,
+    "sha256": "e58351ed7149f290a54534538badd4077cdbe6fddc964b24d0bee870415d1514"
+  }
+]
