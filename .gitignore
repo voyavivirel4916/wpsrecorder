@@ -1,0 +1,6 @@
+/build*/
+/bin/
+/evidence/
+*.mp4
+*.part
+__pycache__/
